@@ -1,102 +1,92 @@
-# 📚 Library Management System
+# 📚 Library Management System — Moroccan Parliament
 
-A robust, full-stack Library Management System combining a **Java Spring Boot** backend and a **React.js** frontend. This application facilitates seamless management of library resources with secure user authentication, dynamic book catalogs, and administrative controls.
+A full-stack web application for managing the internal library of the **Moroccan Parliament (Chambre des Représentants)**: book catalog, authors, users and borrow tracking.
 
----
+> Built during my Full-Stack Developer internship at the Moroccan Parliament (Chambre des Représentants), May–June 2025.
 
-## 🚀 Features
-
-- 🔐 User authentication and role-based access control  
-- 📖 Browse and search through a comprehensive book catalog  
-- 🛎️ Reserve, borrow, and return books with real-time updates  
-- 🧑‍💼 Admin dashboard for managing users, inventory, and loans  
-- 📱 Fully responsive React UI for desktop and mobile experiences  
+![Welcome page](docs/screenshots/welcome.png)
 
 ---
 
-## 🛠 Technologies Used
+## ✨ Features
 
-| Layer    | Technologies                             |
-|----------|----------------------------------------|
-| Backend  | Java, Spring Boot, Spring Security, JPA/Hibernate |
-| Frontend | React.js, JavaScript (ES6+), CSS       |
-| Database | MySQL (or any relational database)      |
-| Build Tools | Maven/Gradle (backend), npm/yarn (frontend) |
+- 📖 **Books management:** add, edit and delete books with category and author
+- ✍️ **Authors management:** maintain the list of authors
+- 👥 **Users management:** create and manage library users and their roles (Admin, Librarian, User)
+- 🔄 **Borrow tracking:** record borrows and returns, with live stats (active, returned, total)
+- 🌍 **Internationalization:** UI built with i18next, with right-to-left (Arabic) layout support
 
----
+## 🛠️ Tech Stack
+
+| Layer | Technologies |
+|-------|--------------|
+| **Frontend** | React 18, Material UI, React Bootstrap, React Router, Axios, i18next |
+| **Backend** | Java 17, Spring Boot 3, Spring Data JPA (Hibernate), Bean Validation, ModelMapper, Lombok |
+| **Database** | MySQL |
+| **Build tools** | Maven, npm |
+| **Methodology** | Agile / Scrum |
+
+## 📸 Screenshots
+
+| Books | Borrows |
+|-------|---------|
+| ![Books](docs/screenshots/books.png) | ![Borrows](docs/screenshots/borrows.png) |
+
+| Users | Authors |
+|-------|---------|
+| ![Users](docs/screenshots/users.png) | ![Authors](docs/screenshots/authors.png) |
 
 ## 📁 Project Structure
 
-/library-backend # Java Spring Boot backend source code
-/library-frontend # React.js frontend source code
-/security-test # Security tests and configurations
+```
+library-management-system/
+├── library-backend/     # Spring Boot REST API (controllers, services, repositories, DTOs, entities)
+├── library-frontend/    # React application
+└── docs/screenshots/    # Application screenshots
+```
 
+## ⚙️ Getting Started
 
----
+### Prerequisites
+- Java 17+
+- Node.js 18+
+- MySQL 8+
 
-## ⚙️ Installation & Setup
+### 1. Database
+```sql
+CREATE DATABASE library_db;
+```
 
-### Backend
+### 2. Backend
+Database credentials are read from environment variables:
 
-1. Navigate to backend folder:  
-
+```bash
 cd library-backend
+export DB_URL="jdbc:mysql://localhost:3306/library_db"
+export DB_USERNAME="root"
+export DB_PASSWORD="your_password"
+./mvnw spring-boot:run
+```
+The API runs on `http://localhost:8082`.
 
-2. Build and install dependencies:  
-
-./mvnw clean install
-
-3. Configure your database and application properties in `src/main/resources/application.properties`.
-   
-4. Run the backend server:
-   
-   ./mvnw spring-boot:run
-
-   
-### Frontend
-
-1. Navigate to frontend folder:  
-
-cd ../library-frontend
-
-2. Install npm packages:  
-
-npm install
-
-3. Start the React development server:  
-
+### 3. Frontend
+```bash
+cd library-frontend
+npm install --legacy-peer-deps
 npm start
+```
+The app runs on `http://localhost:3000`.
 
+## 🔌 Main API Endpoints
 
----
-
-## 🎯 Usage
-
-- Access the frontend UI via `http://localhost:3000`  
-- The frontend communicates with the backend API (usually `http://localhost:8080`)  
-- Use the interface for managing book loans, reservations, and admin tasks  
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
-
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/achrafelamri/library-management-system/issues).
-
----
+| Resource | Endpoints |
+|----------|-----------|
+| Books | `GET/POST /api/books` · `GET/PUT/DELETE /api/books/{id}` |
+| Authors | `GET/POST /api/authors` · `GET/PUT/DELETE /api/authors/{id}` |
+| Users | `GET/POST /api/users` · `GET/PUT/DELETE /api/users/{id}` |
+| Borrows | `GET/POST /api/borrows` · `GET/PUT/DELETE /api/borrows/{id}` · `GET /api/borrows/user/{userId}` |
 
 ## 👤 Author
 
-Developed by Achraf El Amri
-
----
-
-✨ *Thank you for checking out this project!*  
-
-
-
+Developed by **ELAMRI Achraf**
+[LinkedIn](https://www.linkedin.com/in/achrafelamri) · [GitHub](https://github.com/achrafelamri)

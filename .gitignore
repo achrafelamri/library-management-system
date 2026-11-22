@@ -1,0 +1,19 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Backend
+library-backend/target/
+library-backend/logs/
+*.log
+
+# Frontend
+library-frontend/node_modules/
+library-frontend/build/
+
+# Env
+.env
+.env.*
+*.bak

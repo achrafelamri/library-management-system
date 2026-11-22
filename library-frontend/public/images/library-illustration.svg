@@ -1,0 +1,50 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#F5F7FA" />
+  
+  <!-- Bookshelf -->
+  <rect x="100" y="100" width="200" height="180" fill="#E1E5EA" rx="4" />
+  
+  <!-- Shelves -->
+  <line x1="100" y1="150" x2="300" y2="150" stroke="#B8C2CC" stroke-width="2" />
+  <line x1="100" y1="200" x2="300" y2="200" stroke="#B8C2CC" stroke-width="2" />
+  <line x1="100" y1="250" x2="300" y2="250" stroke="#B8C2CC" stroke-width="2" />
+  
+  <!-- Books -->
+  <!-- First Shelf -->
+  <rect x="110" y="110" width="15" height="30" fill="#4F46E5" rx="2" />
+  <rect x="130" y="110" width="15" height="40" fill="#10B981" rx="2" />
+  <rect x="150" y="110" width="15" height="35" fill="#F59E0B" rx="2" />
+  <rect x="170" y="110" width="15" height="38" fill="#EF4444" rx="2" />
+  <rect x="190" y="110" width="15" height="42" fill="#8B5CF6" rx="2" />
+  
+  <!-- Second Shelf -->
+  <rect x="110" y="160" width="15" height="35" fill="#3B82F6" rx="2" />
+  <rect x="130" y="160" width="15" height="30" fill="#10B981" rx="2" />
+  <rect x="150" y="160" width="15" height="38" fill="#F59E0B" rx="2" />
+  <rect x="170" y="160" width="15" height="32" fill="#EF4444" rx="2" />
+  <rect x="190" y="160" width="15" height="35" fill="#8B5CF6" rx="2" />
+  
+  <!-- Third Shelf -->
+  <rect x="110" y="210" width="15" height="35" fill="#3B82F6" rx="2" />
+  <rect x="130" y="210" width="15" height="40" fill="#10B981" rx="2" />
+  <rect x="150" y="210" width="15" height="30" fill="#F59E0B" rx="2" />
+  <rect x="170" y="210" width="15" height="38" fill="#EF4444" rx="2" />
+  <rect x="190" y="210" width="15" height="35" fill="#8B5CF6" rx="2" />
+  
+  <!-- Table -->
+  <rect x="100" y="250" width="200" height="10" fill="#A0AEC0" rx="2" />
+  <rect x="130" y="260" width="15" height="20" fill="#718096" rx="2" />
+  <rect x="255" y="260" width="15" height="20" fill="#718096" rx="2" />
+  
+  <!-- Person -->
+  <circle cx="250" cy="220" r="15" fill="#4A5568" />
+  <rect x="245" y="235" width="10" height="20" fill="#4A5568" />
+  <line x1="240" y1="245" x2="230" y2="255" stroke="#4A5568" stroke-width="3" />
+  <line x1="260" y1="245" x2="270" y2="255" stroke="#4A5568" stroke-width="3" />
+  <line x1="245" y1="255" x2="235" y2="270" stroke="#4A5568" stroke-width="3" />
+  <line x1="255" y1="255" x2="265" y2="270" stroke="#4A5568" stroke-width="3" />
+  
+  <!-- Book in hand -->
+  <rect x="270" y="230" width="10" height="15" fill="#F59E0B" rx="1" />
+</svg>

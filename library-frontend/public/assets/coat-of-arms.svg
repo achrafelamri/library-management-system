@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/20000/svg">
+  <circle cx="50" cy="50" r="45" fill="#C19A6B" stroke="#0A3D62" stroke-width="2"/>
+  <path d="M50 15L60 40H90L65 55L75 80L50 65L25 80L35 55L10 40H40L50 15Z" fill="#0A3D62"/>
+  <text x="50" y="90" text-anchor="middle" font-family="Arial" font-size="8" font-weight="bold" fill="#0A3D62">MOROCCO</text>
+</svg>

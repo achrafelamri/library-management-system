@@ -1,0 +1,52 @@
+/* Ensure the modal appears above everything else */
+.return-date-modal {
+  z-index: 1060; /* Higher than Bootstrap's default modal z-index (1050) */
+}
+
+/* Make the modal more visible */
+.return-date-modal .modal-dialog {
+  margin: 2rem auto;
+  max-width: 500px;
+}
+
+/* Style the modal content */
+.return-date-modal .modal-content {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Style the date input */
+.return-date-modal .form-control-lg {
+  padding: 0.8rem 1rem;
+  font-size: 1.1rem;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+}
+
+/* Style the buttons */
+.return-date-modal .btn {
+  padding: 0.5rem 1.5rem;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.return-date-modal .btn-primary {
+  background-color: #0d6efd;
+  border: none;
+}
+
+.return-date-modal .btn-primary:hover {
+  background-color: #0b5ed7;
+  transform: translateY(-1px);
+}
+
+.return-date-modal .btn-outline-secondary {
+  border: 1px solid #dee2e6;
+}
+
+.return-date-modal .btn-outline-secondary:hover {
+  background-color: #f8f9fa;
+  transform: translateY(-1px);
+}
